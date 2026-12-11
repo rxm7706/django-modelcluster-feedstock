@@ -9,7 +9,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/d/django-modelcluster/django_modelcluster-${{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/d/django-modelcluster/django_modelcluster-${{ version }}.tar.gz
   sha256: a33f28fab3dce2031ab2f4eb4ddb7cb82d8f5d1a620fa0547350170db80a7d35
 
 build:
